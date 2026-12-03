@@ -1,0 +1,20 @@
+format = "v2"
+
+[template]
+slug = "workspace-colors"
+title = "Workspace Colors"
+description = "Preview and apply accent colors to a Studio workspace."
+thumbnail = "template.svg"
+version = "v1"
+
+[recipe]
+include = ["template_sources/workspace_colors", "system/scripts/workspace_bare_scripts/boot_workspace_colors.py", "system/supervisord.conf.d/workspace-colors.conf", ".gitignore", "LICENSE"]
+data_include = []
+exclude = ["data/", "themes/workspace-colors/", ".external_worktrees/"]
+modification_rules = ["Bundle the app and copy it to a new standalone checkout before starting it. Preserve all workspace theme settings on install."]
+
+[requirements]
+
+[environment]
+apt = []
+env_d_units = []

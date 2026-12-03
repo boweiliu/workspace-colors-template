@@ -1,0 +1,44 @@
+/* Periwinkle Indigo part styles: tinted window borders, focused taskbar chip, and bottom taskbar accent border. */
+::selection {
+  background: rgb(74 103 184 / 0.22);
+}
+
+/* Keep window-frame transparent so the live app page underneath stays visible. */
+[data-part="window-frame"] {
+  border: 1.5px solid var(--theme-window-border-unfocused);
+  background: transparent;
+}
+
+[data-part="window"][data-focused="true"] [data-part="window-frame"] {
+  border: 2px solid var(--theme-window-border-focused);
+}
+
+[data-part="window"][data-window-state="FULLSCREEN"] [data-part="window-frame"] {
+  border: none;
+}
+
+[data-part="title-bar"] {
+  border-bottom-color: var(--theme-window-border-unfocused);
+}
+
+[data-part="title-bar"][data-focused="true"] {
+  border-bottom-color: var(--theme-taskbar-top);
+}
+
+[data-part="taskbar"] {
+  border-top: 1px solid var(--theme-taskbar-top);
+  border-bottom: 3px solid var(--theme-taskbar-bottom);
+}
+
+[data-part="taskbar-entry"][data-focused="true"] {
+  background: var(--c-accent-light);
+  color: var(--c-accent);
+}
+
+[data-part="launcher-field"]:focus-within {
+  border-color: var(--c-accent);
+}
+
+[data-part="dialog"] {
+  border: 1.5px solid var(--theme-window-border-unfocused);
+}

@@ -76,6 +76,7 @@ data/.tickets/*
 # External repos we're actively working on (e.g. mngr) live here as standalone
 # clones, separate from the read-only vendor/ subtrees. See CLAUDE.md.
 **/.external_worktrees/
+/themes/workspace-colors/
 
 # Byte-compiled / optimized / DLL files
 **/__pycache__/

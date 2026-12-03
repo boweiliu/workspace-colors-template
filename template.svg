@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 240 160" role="img" aria-labelledby="title description">
+  <title id="title">Workspace Colors</title>
+  <desc id="description">A little periwinkle workspace with four color swatches and a sample chat window.</desc>
+  <rect width="240" height="160" rx="18" fill="#eff1fa"/>
+  <rect x="18" y="12" width="204" height="137" rx="12" fill="#fff" stroke="#d4ddf2"/>
+  <text x="31" y="35" font-family="system-ui, sans-serif" font-weight="700" font-size="15" fill="#212840">Workspace Colors</text>
+  <g>
+    <circle cx="40" cy="52" r="7" fill="#4a67b8"/>
+    <circle cx="60" cy="52" r="7" fill="#35648c"/>
+    <circle cx="80" cy="52" r="7" fill="#1d7496"/>
+    <circle cx="100" cy="52" r="7" fill="#3d4e96"/>
+  </g>
+  <rect x="31" y="69" width="178" height="55" rx="6" fill="#f7f8fd" stroke="#8fa6e0" stroke-width="2"/>
+  <path d="M37 70h166v10H37z" fill="#eef1f9"/>
+  <circle cx="44" cy="92" r="4" fill="#8fa6e0"/>
+  <rect x="52" y="89" width="64" height="6" rx="3" fill="#d4ddf2"/>
+  <rect x="118" y="100" width="79" height="13" rx="6.5" fill="#e2e7f5"/>
+  <path d="M32 117h176v5H32z" fill="#f4f6fc"/>
+  <path d="M37 124h166" stroke="#4a67b8" stroke-width="2" stroke-linecap="round"/>
+  <rect x="158" y="129" width="50" height="13" rx="5" fill="#4a67b8"/>
+  <text x="183" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#fff">Confirm</text>
+</svg>

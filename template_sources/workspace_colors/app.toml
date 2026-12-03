@@ -1,0 +1,8 @@
+name = "workspace-colors"
+display_name = "Workspace Colors"
+description = "Preview and apply accent colors to the workspace."
+api_schema_path = "/api/schema"
+icon = "icon.svg"
+priority = "user"
+program = "workspace-colors"
+stop_when_no_windows = false

@@ -1,0 +1,10 @@
+contract = 1
+id = "periwinkle-indigo"
+name = "Periwinkle Indigo"
+description = "Standard workspace look with periwinkle-blue accents, window borders, and taskbar trim."
+base = "standard"
+
+[styles]
+files = ["tokens.css", "parts.css"]
+
+# [chrome] and [icons] are taken from the base until this theme sets its own.

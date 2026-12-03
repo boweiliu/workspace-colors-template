@@ -1,0 +1,25 @@
+/* Periwinkle Indigo: blue accents with a faint tint across chat surfaces and the taskbar. */
+:root {
+  --c-bg: #f6f7fc;
+  --c-bg-sidebar: #eff1fa;
+  --c-bg-chat: #f7f8fd;
+  --c-bg-composer: #fbfcff;
+  --c-bg-code: #eef1f9;
+  --c-surface: #fbfcff;
+  --c-surface-secondary: #eff1fa;
+
+  --c-accent: #4a67b8;
+  --c-accent-hover: #3b549a;
+  --c-accent-light: #e9eefb;
+  --c-bg-user-bubble: rgb(74 103 184 / 0.12);
+  --c-border: #dde2ef;
+  --c-border-faint: #e9edf7;
+  --c-border-strong: #b9c5e3;
+
+  --desk-taskbar-surface: #f4f6fc;
+
+  --theme-window-border-focused: #8fa6e0;
+  --theme-window-border-unfocused: #d4ddf2;
+  --theme-taskbar-top: #c7d4f2;
+  --theme-taskbar-bottom: #4a67b8;
+}

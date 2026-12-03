@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workspace Colors</title>
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body>
+<main>
+<h1>Workspace Colors</h1>
+<p>Pick a color and preview it on the window border, chat, and taskbar.</p>
+<fieldset>
+<legend>Palettes</legend>
+<div class="presets">
+<button type="button" class="preset" data-color="#4a67b8" aria-pressed="true"><span class="dot" style="--swatch:#4a67b8"></span>Periwinkle Indigo</button>
+<button type="button" class="preset" data-color="#35648c" aria-pressed="false"><span class="dot" style="--swatch:#35648c"></span>Glacier Slate</button>
+<button type="button" class="preset" data-color="#1d7496" aria-pressed="false"><span class="dot" style="--swatch:#1d7496"></span>Cerulean Sky</button>
+<button type="button" class="preset" data-color="#3d4e96" aria-pressed="false"><span class="dot" style="--swatch:#3d4e96"></span>Twilight Cobalt</button>
+</div>
+</fieldset>
+<div class="custom">
+<label for="color">Custom accent</label>
+<input id="color" type="color" value="#4a67b8">
+<input id="hex" type="text" aria-label="Accent hex code" value="#4a67b8" maxlength="7" spellcheck="false">
+</div>
+<div class="caption">Workspace preview</div>
+<div class="desktop" id="desktop">
+  <div class="window">
+    <div class="titlebar">Chat</div>
+    <div class="messages">
+      <div class="assistant"><img alt="" src="/static/heart-bubble.svg">Here’s how this accent looks in chat.</div>
+      <div class="message">Keep the background tint subtle.</div>
+    </div>
+  </div>
+  <div class="taskbar">Start <span class="tab">Chat</span></div>
+</div>
+<footer>
+  <span id="status" role="status">Reading workspace colors…</span>
+  <button type="button" id="reset">Reset</button>
+  <button type="button" id="confirm" disabled>Confirm</button>
+</footer>
+</main>
+<script src="/static/colors.js" defer></script>
+
+</body>
+</html>
